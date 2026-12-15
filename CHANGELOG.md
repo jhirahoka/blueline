@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] - 2026-12-15
+
+### Cambiado
+
+- La landing pide a los buscadores que no la indexen (`noindex`) mientras su contenido sea provisional.
+
 ## [0.1.0] - 2026-12-15
 
 ### Añadido
