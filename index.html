@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>BlueLine · Fábrica de software agéntica</title>
+  <meta name="description" content="BlueLine lleva tu idea por cuatro estaciones con agentes especializados y personas aprobando cada paso, hasta dejarla desplegada.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <p class="aviso-prueba" role="note"><span aria-hidden="true">⚠</span> Prueba de diseño · v0.1.0</p>
+  <header class="cabecera">
+    <nav class="barra" aria-label="Principal">
+      <a class="marca" href="#inicio"><svg class="marca__glifo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 7-9 13L3 9z"/><path d="M12 2l4 7-4 13-4-13zM3 9h18"/></svg><span>BlueLine</span></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <div class="menu" id="menu">
+        <ul>
+          <li><a href="#estaciones">Estaciones</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+        <button type="button" class="boton boton--acido boton--mini">Hablemos</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+      <img class="hero__fondo" src="assets/img/hero-camara.webp" srcset="assets/img/hero-camara-960.webp 960w, assets/img/hero-camara.webp 1920w" sizes="(min-width: 768px) 100vw, 1000px" width="1920" height="1080" fetchpriority="high" alt="Cámara de laboratorio en penumbra con un anillo de luz azul ultramar, el espacio donde BlueLine da forma al software.">
+      <div class="nucleo-ancla">
+        <img class="nucleo-respaldo" src="assets/img/cristal-fallback.webp" width="1200" height="1200" alt="Objeto que pasa de metal líquido a cristal facetado: una idea que se convierte en software.">
+      </div>
+      <div class="hero__texto contenedor">
+        <p class="chip entrada" style="--i:0">Fábrica de software agéntica</p>
+        <h1 id="titulo-inicio">
+          <span class="linea"><span class="palabra" style="--i:1">Tu</span> <span class="palabra" style="--i:2">idea</span> <span class="palabra" style="--i:3">entra</span> <span class="palabra" style="--i:4"><em class="liquida">líquida</em>.</span></span>
+          <span class="linea"><span class="palabra" style="--i:5">Sale</span> <span class="palabra" style="--i:6">como</span> <span class="palabra" style="--i:7">software.</span></span>
+        </h1>
+        <p class="hero__sub entrada" style="--i:8">Agentes especializados llevan tu requerimiento por cuatro estaciones, con personas aprobando cada paso, hasta dejarlo desplegado.</p>
+        <div class="acciones entrada" style="--i:9">
+          <button type="button" class="boton boton--acido">Cuéntanos tu idea</button>
+          <a class="boton boton--contorno" href="#estaciones">Ver las 4 estaciones</a>
+        </div>
+      </div>
+      <ul class="hero__chips contenedor entrada" style="--i:10" aria-label="Las cuatro estaciones">
+        <li><a href="#estacion-1"><span>01</span> Requerimiento</a></li>
+        <li><a href="#estacion-2"><span>02</span> Codificación</a></li>
+        <li><a href="#estacion-3"><span>03</span> Aprobación</a></li>
+        <li><a href="#estacion-4"><span>04</span> Despliegue</a></li>
+      </ul>
+    </section>
+
+    <section class="estaciones" id="estaciones" aria-labelledby="titulo-estaciones">
+      <div class="contenedor">
+        <h2 id="titulo-estaciones" data-revelar>Cuatro estaciones. <span class="tenue">Una sola materia.</span></h2>
+        <div class="estaciones__rejilla">
+          <div class="escenario">
+            <p class="contador" aria-hidden="true">01</p>
+            <div class="escenario__ancla" aria-hidden="true"></div>
+          </div>
+          <div class="dial" role="group" aria-label="Avance por estaciones">
+            <button type="button" aria-label="Ir a Requerimiento">01</button>
+            <button type="button" aria-label="Ir a Codificación">02</button>
+            <button type="button" aria-label="Ir a Aprobación">03</button>
+            <button type="button" aria-label="Ir a Despliegue">04</button>
+          </div>
+          <ol class="pasos">
+            <li>
+              <article class="estacion" id="estacion-1" aria-labelledby="titulo-estacion-1">
+                <div class="estacion__caja">
+                  <svg class="glifo" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 12c14 22 34 36 34 58a34 34 0 1 1-68 0c0-22 20-36 34-58z"/><path d="M42 74c2 12 10 18 20 19"/></svg>
+                  <p class="estacion__numero">Estación 01</p>
+                  <h3 id="titulo-estacion-1">Requerimiento</h3>
+                  <p>Convertimos una idea suelta en una especificación clara, con criterios de aceptación que se pueden comprobar.</p>
+                  <dl>
+                    <div><dt>Entra</dt><dd>Tu idea, tal como la tienes.</dd></div>
+                    <div><dt>Trabaja</dt><dd>Preguntas, alcance y criterios.</dd></div>
+                    <div><dt>Sale</dt><dd>Especificación y plan aprobados.</dd></div>
+                  </dl>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="estacion" id="estacion-2" aria-labelledby="titulo-estacion-2">
+                <div class="estacion__caja">
+                  <svg class="glifo" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 10l43 25v50l-43 25-43-25V35z"/><path d="M17 35l43 25 43-25M60 60v50M17 85l43-25 43 25M60 10v50"/><circle cx="17" cy="35" r="4"/><circle cx="103" cy="35" r="4"/><circle cx="60" cy="110" r="4"/></svg>
+                  <p class="estacion__numero">Estación 02</p>
+                  <h3 id="titulo-estacion-2">Codificación</h3>
+                  <p>Los agentes escriben primero las pruebas y después el código mínimo que las supera, en paralelo y por tareas.</p>
+                  <dl>
+                    <div><dt>Entra</dt><dd>Especificación y plan.</dd></div>
+                    <div><dt>Trabaja</dt><dd>Agentes en paralelo, tarea a tarea.</dd></div>
+                    <div><dt>Sale</dt><dd>Código probado y documentado.</dd></div>
+                  </dl>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="estacion" id="estacion-3" aria-labelledby="titulo-estacion-3">
+                <div class="estacion__caja">
+                  <svg class="glifo" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 12l36 34-36 62-36-62z"/><path d="M24 46h72M60 12L44 46l16 62 16-62z"/><ellipse class="sello" cx="60" cy="58" rx="52" ry="16"/></svg>
+                  <p class="estacion__numero">Estación 03</p>
+                  <h3 id="titulo-estacion-3">Aprobación</h3>
+                  <p>Revisión de código, seguridad y QA. Nada avanza sin que una persona lo apruebe.</p>
+                  <dl>
+                    <div><dt>Entra</dt><dd>Código con sus pruebas.</dd></div>
+                    <div><dt>Trabaja</dt><dd>Revisión, seguridad y QA.</dd></div>
+                    <div><dt>Sale</dt><dd>El visto bueno de una persona.</dd></div>
+                  </dl>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="estacion" id="estacion-4" aria-labelledby="titulo-estacion-4">
+                <div class="estacion__caja">
+                  <svg class="glifo" viewBox="0 0 120 120" aria-hidden="true"><path d="M20 30l18-6-4 20zM84 16l18 14-22 4zM96 76l8 24-22-8zM22 82l20 10-24 10z"/><path class="hilo" d="M34 40l26 20 24-28M60 60l28 24M60 60L34 90"/><circle class="sello" cx="60" cy="60" r="8"/></svg>
+                  <p class="estacion__numero">Estación 04</p>
+                  <h3 id="titulo-estacion-4">Despliegue</h3>
+                  <p>Publicamos con un plan de reversión y verificamos que todo funciona en producción.</p>
+                  <dl>
+                    <div><dt>Entra</dt><dd>Una versión aprobada.</dd></div>
+                    <div><dt>Trabaja</dt><dd>Publicación y verificación.</dd></div>
+                    <div><dt>Sale</dt><dd>Software en producción.</dd></div>
+                  </dl>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion beneficios" id="beneficios" aria-labelledby="titulo-beneficios">
+      <div class="contenedor">
+        <h2 id="titulo-beneficios" data-revelar>Lo que cambia cuando trabajas con BlueLine</h2>
+        <ul class="bento">
+          <li class="tesela tesela--ancha" data-revelar><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7.5"/></svg><h3>Trazabilidad de punta a punta</h3><p>Cada línea de código se puede seguir hasta el requerimiento que la pidió.</p></li>
+          <li class="tesela" data-revelar><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 11l2 2 4-4"/></svg><h3>Personas en cada compuerta</h3><p>Los agentes proponen; quien decide qué avanza es siempre una persona.</p></li>
+          <li class="tesela" data-revelar><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7.5 15h9"/></svg><h3>Pruebas antes que código</h3><p>Primero definimos cómo se comprueba y después escribimos lo necesario.</p></li>
+          <li class="tesela" data-revelar><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg><h3>Entregas pequeñas y frecuentes</h3><p>Avanzas por incrementos que puedes ver, probar y corregir a tiempo.</p></li>
+          <li class="tesela" data-revelar><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.5v9M18 9.5c0 5-6 4-11.5 7"/></svg><h3>Tu repositorio, tus reglas</h3><p>Trabajamos sobre tu código y respetamos tus convenciones.</p></li>
+          <li class="tesela tesela--ancha" data-revelar><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg><h3>Documentación al día</h3><p>La documentación se actualiza como parte de cada entrega, no cuando sobra tiempo.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion testimonios" id="testimonios" aria-labelledby="titulo-testimonios">
+      <div class="contenedor">
+        <p class="chip" data-revelar>Testimonios ilustrativos</p>
+        <h2 id="titulo-testimonios" data-revelar>Equipos que ya cristalizan sus ideas</h2>
+        <div class="carrusel" role="region" aria-label="Testimonios ilustrativos, desplazables" tabindex="0">
+          <figure class="cita" data-revelar>
+            <blockquote><p>“Llegamos con una idea en una servilleta y salimos con criterios que todo el equipo entendía.”</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">RP</span><span><strong>Responsable de producto</strong><br>empresa de logística</span></figcaption>
+          </figure>
+          <figure class="cita" data-revelar>
+            <blockquote><p>“Saber que una persona aprueba cada paso nos permitió confiar en los agentes.”</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">DT</span><span><strong>Dirección de tecnología</strong><br>organización de salud</span></figcaption>
+          </figure>
+          <figure class="cita" data-revelar>
+            <blockquote><p>“Las entregas pequeñas nos dejaron corregir el rumbo antes de que fuera costoso.”</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">CO</span><span><strong>Coordinación de operaciones</strong><br>comercio minorista</span></figcaption>
+          </figure>
+        </div>
+        <ul class="sectores" aria-label="Sectores de ejemplo">
+          <li>Logística</li><li>Salud</li><li>Educación</li><li>Comercio</li><li>Servicios financieros</li><li>Manufactura</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion preguntas" id="preguntas" aria-labelledby="titulo-preguntas">
+      <div class="contenedor preguntas__rejilla">
+        <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+        <div class="acordeon">
+          <details data-revelar>
+            <summary><h3>¿Qué es una fábrica de software agéntica?</h3></summary>
+            <p>Un proceso de desarrollo en el que agentes de inteligencia artificial especializados hacen el trabajo de cada estación, con reglas claras y personas que supervisan y aprueban.</p>
+          </details>
+          <details data-revelar>
+            <summary><h3>¿Quién aprueba lo que hacen los agentes?</h3></summary>
+            <p>Personas. La especificación, el plan y cada cambio pasan por una compuerta donde alguien revisa y decide si avanza.</p>
+          </details>
+          <details data-revelar>
+            <summary><h3>¿Con qué tecnologías trabajan?</h3></summary>
+            <p>Partimos de las que ya usa tu producto. Si es un proyecto nuevo, proponemos las adecuadas y las acordamos contigo antes de escribir código.</p>
+          </details>
+          <details data-revelar>
+            <summary><h3>¿Cómo empieza un proyecto?</h3></summary>
+            <p>Con una conversación. Nos cuentas tu idea, la convertimos en un requerimiento con criterios de aceptación y, cuando lo apruebas, entra en la fábrica.</p>
+          </details>
+          <details data-revelar>
+            <summary><h3>¿De quién es el código?</h3></summary>
+            <p>Tuyo. Trabajamos en tu repositorio y bajo tus reglas; las condiciones concretas quedan por escrito en el acuerdo.</p>
+          </details>
+          <details data-revelar>
+            <summary><h3>¿Qué pasa si algo falla en producción?</h3></summary>
+            <p>Cada despliegue lleva un plan de reversión. Volvemos a la versión estable, analizamos la causa y la corrección pasa de nuevo por las estaciones.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final" id="contacto" aria-labelledby="titulo-contacto">
+      <img class="final__fondo" src="assets/img/cta-materia.webp" width="1920" height="1080" loading="lazy" alt="">
+      <div class="contenedor final__texto">
+        <h2 id="titulo-contacto" data-revelar>Pon tu primera idea en la fábrica.</h2>
+        <p data-revelar>Escríbenos con lo que tienes, aunque sea una frase. La primera estación se encarga de darle forma.</p>
+        <div class="acciones acciones--centro">
+          <button type="button" class="boton boton--acido boton--grande" data-magnetico>Escribir a BlueLine</button>
+          <a class="enlace" href="#estaciones">Repasar las estaciones</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__fila">
+        <p class="marca"><svg class="marca__glifo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 7-9 13L3 9z"/><path d="M12 2l4 7-4 13-4-13zM3 9h18"/></svg><span>BlueLine</span></p>
+        <nav aria-label="Pie de página">
+          <ul>
+          <li><a href="#estaciones">Estaciones</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+            <li><a href="mailto:hola@blueline.example">hola@blueline.example</a></li>
+            <li><a href="#inicio">Volver arriba</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="pie__gigante" aria-hidden="true">BlueLine</p>
+      <p class="pie__legal">© 2026 BlueLine. Contenido provisional. · v0.1.0</p>
+    </div>
+  </footer>
+</body>
+</html>
