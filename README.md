@@ -21,6 +21,10 @@ node tools/verificar.mjs      # verificador estático; sale con 0 si todo pasa
 
 El servidor solo escucha en `127.0.0.1`, sirve únicamente `GET` y `HEAD`, y no expone archivos ocultos ni rutas fuera de la raíz del proyecto.
 
+## Despliegue
+
+El workflow `.github/workflows/build.yml` se ejecuta en cada push a `master`: ejecuta `node tools/verificar.mjs` y publica en GitHub Pages solo `index.html`, `favicon.svg`, `assets/` y `vendor/`. Las pull requests no lo disparan. En el repositorio, Pages debe tener como origen «GitHub Actions».
+
 ## Estructura
 
 ```text

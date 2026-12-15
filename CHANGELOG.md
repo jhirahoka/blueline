@@ -1,5 +1,11 @@
 # Changelog
 
+## [Sin publicar]
+
+### Añadido
+
+- Workflow de GitHub Actions que verifica el sitio y lo publica en GitHub Pages en cada push a `master`, y Dependabot para las acciones.
+
 ## [0.1.0] - 2026-12-15
 
 ### Añadido
