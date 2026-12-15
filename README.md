@@ -4,7 +4,7 @@ Landing de una página en español para BlueLine, empresa que vende servicios de
 
 HTML, CSS y JavaScript estáticos con módulos ES nativos. Sin framework, sin paso de compilación, sin CDN, sin backend.
 
-**Versión:** 0.1.0 ([cambios](CHANGELOG.md))
+**Versión:** 0.1.1 ([cambios](CHANGELOG.md))
 
 ## Skill de diseño
 
