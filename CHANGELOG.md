@@ -1,5 +1,11 @@
 # Changelog
 
+## [Sin publicar]
+
+### Eliminado
+
+- Distintivo «Prueba de diseño» de la esquina superior derecha; la barra de navegación vuelve a 16 px del borde superior.
+
 ## [0.1.1] - 2026-12-15
 
 ### Cambiado

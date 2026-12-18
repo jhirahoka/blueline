@@ -8,7 +8,7 @@
   --bg: #07060B; --bg-raised: #110F1A; --surface: #1A1726;
   --glass: rgb(26 23 38 / .55); --border: rgb(238 240 255 / .12);
   --text: #EEF0FF; --text-muted: #A3A8C7;
-  --ultramar: #4B5BFF; --ultramar-soft: #8C97FF; --acid: #D4FF3A; --alerta: #FFB020; --on-acid: #07060B;
+  --ultramar: #4B5BFF; --ultramar-soft: #8C97FF; --acid: #D4FF3A; --on-acid: #07060B;
   --chrome: linear-gradient(100deg, #EEF0FF 0%, #8C97FF 35%, #EEF0FF 55%, #4B5BFF 80%, #EEF0FF 100%);
   --display: 'Bricolage', system-ui, sans-serif; --texto: 'InterBL', system-ui, sans-serif;
   --r-pill: 999px; --r-card: 28px; --r-sm: 14px;
@@ -50,8 +50,7 @@ h3 { font-size: clamp(1.375rem, 1rem + 1.2vw, 1.875rem); font-weight: 650; font-
 .marca__glifo { width: 24px; height: 24px; fill: none; stroke: var(--ultramar-soft); stroke-width: 1.6; stroke-linejoin: round; }
 
 /* Navbar */
-.aviso-prueba { position: fixed; top: 0; right: 12px; z-index: 60; margin: 0; padding: 4px 14px 5px; border-radius: 0 0 12px 12px; background: var(--alerta); color: var(--on-acid); font: 700 .8125rem/1.4 var(--display); pointer-events: none; }
-.cabecera { position: fixed; inset: 36px 12px auto; z-index: 40; display: flex; justify-content: center; }
+.cabecera { position: fixed; inset: 16px 12px auto; z-index: 40; display: flex; justify-content: center; }
 .barra { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; width: 100%; padding: 8px 10px 8px 20px; transition: padding var(--dur-base) var(--ease-out); }
 .barra::before { content: ''; position: absolute; inset: 0; z-index: -1; border: 1px solid var(--border); border-radius: var(--r-card); background: var(--glass); backdrop-filter: blur(18px) saturate(140%); }
 .menu { display: flex; align-items: center; gap: 8px; width: 100%; overflow-x: auto; padding: 4px; }
